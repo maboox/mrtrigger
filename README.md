@@ -2,6 +2,12 @@
 
 **▶️ بازی کن / Play: https://maboox.github.io/mrtrigger/**
 
+<p align="center">
+  <img src="docs/mrtrigger-1.jpg" alt="mrtrigger-1" width="260">
+  <img src="docs/mrtrigger-2.jpg" alt="mrtrigger-2" width="260">
+</p>
+
+
 بازی تیراندازی پله‌ای، الهام‌گرفته از سبک «Mr Gun»، با طرح‌ها و نام‌های اختصاصی. بدون سرور و مناسب GitHub Pages. زبان پیش‌فرض فارسی است و انگلیسی هم دارد. فونت وزیرمتن داخل خود بازی است.
 
 ## فارسی
